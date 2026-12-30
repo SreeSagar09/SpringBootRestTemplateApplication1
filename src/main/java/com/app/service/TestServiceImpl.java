@@ -20,21 +20,21 @@ public class TestServiceImpl implements TestService {
 	@Override
 	public void doTesting() throws Exception {
 		try {
-			URI uri1 = new URI("http://localhost:8080/SpringBootRestApplication1/app/handlerMethod1");
+			URI uri1 = new URI("http://localhost:8080/SpringBootRestTemplateApplication1/app/handlerMethod1");
 			RequestEntity<?> requestEntity1 = new RequestEntity<>(HttpMethod.GET, uri1);
 			
 			ResponseEntity<List> responseEntity1 = restTemplate.exchange(requestEntity1, List.class);
 			System.out.println("StatusCode: "+responseEntity1.getStatusCodeValue()+", ResponseBody: "+responseEntity1.getBody());
 		
 			
-			URI uri2 = new URI("http://localhost:8080/SpringBootRestApplication1/app/handlerMethod2");
+			URI uri2 = new URI("http://localhost:8080/SpringBootRestTemplateApplication1/app/handlerMethod2");
 			RequestEntity<?> requestEntity2 = new RequestEntity<>(HttpMethod.GET, uri2);
 			
 			ResponseEntity<Map> responseEntity2 = restTemplate.exchange(requestEntity2, Map.class);
 			System.out.println("StatusCode: "+responseEntity2.getStatusCode().value()+", StatusName: "+responseEntity2.getStatusCode().name()+", ResponseBody: "+responseEntity2.getBody());
 			
 			
-			URI uri3 = new URI("http://localhost:8080/SpringBootRestApplication1/app/handlerMethod3");
+			URI uri3 = new URI("http://localhost:8080/SpringBootRestTemplateApplication1/app/handlerMethod3");
 			RequestEntity<?> requestEntity3 = new RequestEntity<>(HttpMethod.GET, uri3);
 			
 			ResponseEntity<Map> responseEntity3 = restTemplate.exchange(requestEntity3, Map.class);

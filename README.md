@@ -1,1 +1,1 @@
-A Program to show how to configure spring security with SecurityFilterChain interface, method level role based authentication:
+A Program to show how to call simple get rest endpoints by using RestTemplate class exchange method:
