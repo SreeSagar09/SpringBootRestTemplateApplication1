@@ -1,0 +1,14 @@
+A Program to show how to call simple get rest endpoints by using RestTemplate class exchange method:
+Programs:
+* 
+Notes:
+* The 'RestTemplate' is a synchronous, client side http utility class used to consume Restful services.
+* The 'RestTemplate' class is introduced in Spring 3.0 version.
+* The 'exchange' method is used to connect the rest api and return the ResponseEntity class object.
+* One of the overloaded 'exchange' method signature is:
+  public <T> ResponseEntity<T> exchange(RequestEntity<?> entity, Class<T> responseType) throws RestClientException. 
+Output:
+From main method in SpringBootRestApplication1Application class.
+StatusCode: 200, ResponseBody: [A, B, C]
+StatusCode: 200, StatusName: OK, ResponseBody: {1=One, 2=Two}
+StatusCode: 200, StatusName: OK, ResponseBody: {Alphabets=[A, B, C], 1=One, 2=Two}
